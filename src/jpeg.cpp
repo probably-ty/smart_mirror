@@ -43,7 +43,7 @@ void displayJPEG(const char* filename)
 
     Serial.println("Drawing JPEG...");
 
-    uint16_t rc = TJpgDec.drawSdJpg(0, 0, filename);
+    uint16_t rc = TJpgDec.drawSdJpg(0, 50, filename); // Draw the JPEG image at coordinates (0, 50)
 
     if (rc == 0)
     {

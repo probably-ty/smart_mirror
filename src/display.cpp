@@ -27,6 +27,11 @@ void displayNewItem(int eventNumber)
 {
     tft.fillScreen(TFT_BLACK);
 
+    // Time
+    tft.setTextSize(2);
+    tft.setCursor(0, 20);
+    tft.println(schedInfo.at(eventNumber).time);
+
     displayJPEG(schedInfo.at(eventNumber).img.c_str());
 }
 

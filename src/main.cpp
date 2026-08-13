@@ -39,7 +39,7 @@ void setup() {
 
   tft.fillScreen(TFT_BLACK);
 
-  tft.setTextColor(TFT_GOLD);
+  tft.setTextColor(TFT_WHITE);
   tft.setTextSize(2);
 
   tft.setCursor(0, 0);
