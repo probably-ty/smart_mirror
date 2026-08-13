@@ -1,8 +1,9 @@
 #include "globals.h"
+#include "secrets.h"
 
 // WiFi
-const char* ssid = "Click for Virus";
-const char* password = "D@LanQiul3rs";
+const char* ssid = WIFI_SSID;
+const char* password = WIFI_PASSWORD;
 
 // TFT
 TFT_eSPI tft = TFT_eSPI();
