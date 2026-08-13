@@ -1,0 +1,36 @@
+#include "globals.h"
+
+// WiFi
+const char* ssid = "Click for Virus";
+const char* password = "D@LanQiul3rs";
+
+// TFT
+TFT_eSPI tft = TFT_eSPI();
+
+// API
+String BaseUrl =
+    "https://www.thesportsdb.com/api/v1/json/123/eventsday.php?d=";
+
+String endpoint = BaseUrl;
+
+// Time
+time_t currentTime;
+struct tm currentTimeInfo;
+char ReadableCurrentTime[50];
+char output[50];
+
+// Timers
+unsigned long startMillis = 0;
+unsigned long currentMillis = 0;
+
+unsigned long starThirtySecTimer = 0;
+unsigned long currenThirtySecTimer = 0;
+
+unsigned long thirtySecDelay = 30000;
+unsigned long hourDelay = 360000;
+
+// Display
+int displayedEvent = 0;
+
+// Schedule
+vector<scheduleInformation> schedInfo;

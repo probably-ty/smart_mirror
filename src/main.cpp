@@ -35,7 +35,7 @@ unsigned long currentMillis = 0;
 unsigned long starThirtySecTimer = 0;
 unsigned long currenThirtySecTimer = 0;
 unsigned long thirtySecDelay= 30000;
-unsigned long hourDelay = 360000; // Delay between API calls (360000 seconds/ 1 hour)
+unsigned long hourDelay = 3600000; // Delay between API calls (360000 seconds/ 1 hour)
 
 String scheduleData[10]; // Array to hold the schedule data
 int displayedEvent = 0;
