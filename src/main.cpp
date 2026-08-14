@@ -140,6 +140,7 @@ void loop() {
         SD.remove(schedInfo.at(i).img.c_str()); // Remove the image file from SD card
       }
       schedInfo.clear(); // Clear the vector
+      syncTime(); // Sync the time agains
       getScheduleData();
     }
     
