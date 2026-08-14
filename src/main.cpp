@@ -67,38 +67,6 @@ void setup() {
 
     Serial.println("SD card works.");
 
-  // =========================
-  // TEST SD FILE
-  // =========================
-
-    File file = SD.open("/test/testfile.txt");
-
-    if (!file)
-    {
-        Serial.println("Failed to open test.txt");
-    }
-    else
-    {
-      Serial.println("Contents of test.txt:");
-
-      while (file.available())
-      {
-        Serial.write(file.read());
-      }
-
-      file.close();
-
-      Serial.println("\nDone reading file.");
-    }
-
-
-
-    // =========================
-    // TEST JPEG
-    // =========================
-
-    displayJPEG("/test/test.jpg");
-
 
     // =========================
     // WIFI
@@ -124,18 +92,6 @@ void setup() {
 
     syncTime();    
 
-
-    // =========================
-    // TEST IMAGE DOWNLOAD
-    // =========================
-
-    String imageURL ="https://www.thesportsdb.com/images/media/event/thumb/g1wdfv1784759802.jpg";
-
-    downloadImage(imageURL,"/event.jpg");
-
-    displayJPEG("/event.jpg");
-
-    SD.remove("/event.jpg");
 
 
     // =========================
