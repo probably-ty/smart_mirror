@@ -28,7 +28,7 @@ unsigned long starThirtySecTimer = 0;
 unsigned long currenThirtySecTimer = 0;
 
 unsigned long thirtySecDelay = 30000;
-unsigned long hourDelay = 360000;
+unsigned long hourDelay = 3600000; //1 hour in milliseconds
 
 // Display
 int displayedEvent = 0;
