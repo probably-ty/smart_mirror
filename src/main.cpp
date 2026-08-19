@@ -15,7 +15,22 @@
 #include "network.h"
 #include "time_utils.h"
 
+#include "webpage.h"
+#include "WebServer.h"
 
+WebServer server(80); // Create a web server object that listens on port 80
+
+void handleRoot() {
+  server.send(200, "text/html", webpage); // Send the HTML page to the client
+}
+
+void handleUpdate() {
+  // Handle update schedule logic here
+}
+
+void handleClear() {
+  // Handle clear schedule logic here
+}
 
 void setup() {
   Serial.begin(115200);
@@ -84,6 +99,16 @@ void setup() {
     }
 
     Serial.println("\nConnected to Wi-Fi");
+    Serial.print("IP Address: ");
+    Serial.println(WiFi.localIP());
+
+    // =========================
+    // WEB SERVER
+    // =========================
+
+    server.on("/", handleRoot); // Define the root URL handler
+
+    server.begin(); // Start the web server
 
 
     // =========================
@@ -119,6 +144,8 @@ void setup() {
 }
 
 void loop() {
+
+  server.handleClient(); // Handle incoming client requests
 
   currentMillis = millis(); // Get the current time
   currenThirtySecTimer = millis();
